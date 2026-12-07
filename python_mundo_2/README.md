@@ -17,12 +17,14 @@ pelo professor Gustavo Guanabara no [Curso em Vídeo](https://cursoemvideo.com).
 
 ### Condições Aninhadas (`if...elif`)
 
-* [x] **Exercício 01:** Aprovando Empréstimo
-* [x] **Exercício 02:** Conversor de Bases Numéricas
+* [x] **Exercício 01:** Aprovando empréstimo
+* [x] **Exercício 02:** Conversor de bases numéricas
 * [x] **Exercício 03:** Comparando números
-* [x] **Exercício 04:** Alistamento Militar
+* [x] **Exercício 04:** Alistamento militar
 * [x] **Exercício 05:** Média
 * [x] **Exercicio 06:** Categorias por idade
+* [x] **Exercicio 07:** Tipos de triângulos
+* [x] **Exercicio 08:** Calculo de IMC
 
 ---
 
