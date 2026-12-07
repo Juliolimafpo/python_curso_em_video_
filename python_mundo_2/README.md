@@ -22,6 +22,7 @@ pelo professor Gustavo Guanabara no [Curso em Vídeo](https://cursoemvideo.com).
 * [x] **Exercício 03:** Comparando números
 * [x] **Exercício 04:** Alistamento Militar
 * [x] **Exercício 05:** Média
+* [x] **Exercicio 06 ** Categorias por idade
 
 ---
 
