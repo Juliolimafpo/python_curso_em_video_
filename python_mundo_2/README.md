@@ -26,6 +26,7 @@ pelo professor Gustavo Guanabara no [Curso em Vídeo](https://cursoemvideo.com).
 * [x] **Exercicio 07:** Tipos de triângulos
 * [x] **Exercicio 08:** Calculo de IMC
 * [x] **Exercicio 09:** Gerenciador de pagamentos
+* [x] **Exercicio 10:** Jogo Jokenpô
 
 ---
 
