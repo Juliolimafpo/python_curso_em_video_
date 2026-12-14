@@ -9,7 +9,7 @@ print('[3] Tesoura')
 print(10 * '-=-')
 
 jogador = input('Qual a sua jogada? ').strip()
-computador = str(randint(1, 3))
+computador = str(randint(1, 3)) 
 
 print('Processando...')
 sleep(1)
