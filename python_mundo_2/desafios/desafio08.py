@@ -7,8 +7,8 @@ print(10 * "=")
 altura = float(input("Sua altura, M: "))
 peso = float(input("Seu peso, KG: "))
 
-imc = peso / (altura * altura)
-print(f"Seu IMC é de {imc}")
+imc = peso / (altura**2)
+print(f"Seu IMC é de {imc:.2f}")
 
 print("Processando...")
 sleep(1)
