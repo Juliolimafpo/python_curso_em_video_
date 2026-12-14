@@ -34,6 +34,6 @@ elif resp == "4":
     print(f"Sua compra será parcelada em {total_parcelas}x de R${parcela:.2f}")
 else:
     valido = False
-    print("Opção Invalida")
+    print("Opção Invalida!")
 if valido:
     print(f"O valor a ser pago será de {valor_final:.2f}")
