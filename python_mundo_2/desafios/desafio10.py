@@ -1,18 +1,23 @@
 from random import randint
 from time import sleep
 
-print(10 * "-=-")
+print(12 * "-=-")
 print("Jokenpô")
 print("[1] Pedra")
 print("[2] Papel")
 print("[3] Tesoura")
-print(10 * "-=-")
+print(12 * "-=-")
 
 jogador = input("Qual a sua jogada? ").strip()
 computador = str(randint(1, 3))
 
-print("Processando...")
+
 sleep(1)
+print("JO")
+sleep(1)
+print("KEN")
+sleep(1)
+print("PO!!!!")
 
 if computador == "3":
     print("Computador jogou Tesouraa")
