@@ -15,7 +15,7 @@ print("Processando...")
 sleep(1)
 
 if computador == "3":
-    print("Computador jogou Tesoura")
+    print("Computador jogou Tesouraa")
 elif computador == "2":
     print("Computador jogou papel")
 else:
