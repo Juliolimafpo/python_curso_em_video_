@@ -22,19 +22,29 @@ pelo professor Gustavo Guanabara no [Curso em Vídeo](https://cursoemvideo.com).
 - [x] **Exercício 03:** Comparando números
 - [x] **Exercício 04:** Alistamento militar
 - [x] **Exercício 05:** Média
-- [x] **Exercicio 06:** Categorias por idade
-- [x] **Exercicio 07:** Tipos de triângulos
-- [x] **Exercicio 08:** Calculo de IMC
-- [x] **Exercicio 09:** Gerenciador de pagamentos
-- [x] **Exercicio 10:** Jogo Jokenpô
+- [x] **Exercício 06:** Categorias por idade
+- [x] **Exercício 07:** Tipos de triângulos
+- [x] **Exercício 08:** Cálculo de IMC
+- [x] **Exercício 09:** Gerenciador de pagamentos
+- [x] **Exercício 10:** Jogo Jokenpô
 
-### Laços de repetição (`for...while...dowhile`)
+### Laços de repetição (`for`)
 
-- [x] **Exercicio 11:** Contagem regressiva
+- [x] **Exercício 11:** Contagem regressiva
+- [x] **Exercício 12:** Números pares até 50
+- [x] **Exercício 13:** Múltiplos de 3 ímpares
+- [x] **Exercício 14:** Tabuada com número do usuário
+- [x] **Exercício 15:** Soma de pares digitados pelo usuário
+- [x] **Exercício 16:** PA (10 primeiros termos)
+- [x] **Exercício 17:** Números primos
+- [x] **Exercício 18:** Descobrindo palíndromo
+- [x] **Exercício 19:** Maior ou menor de idade
+- [x] **Exercício 20:** Maior e menor peso
+- [x] **Exercício 21:** Analisador completo
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
 - **Linguagem:** Python 3
-- **IDE / Editor:** PyCharm
+- **IDE / Editor:** VS Code
