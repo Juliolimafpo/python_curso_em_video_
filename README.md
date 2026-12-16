@@ -13,6 +13,7 @@ Repositório com todos os exercícios e desafios resolvidos durante as aulas de 
 * Python 3
 * PyCharm
 * Git & GitHub
+* VsCode
 
 ---
 
