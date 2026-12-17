@@ -34,7 +34,7 @@ pelo professor Gustavo Guanabara no [Curso em Vídeo](https://cursoemvideo.com).
 - [x] **Exercício 12:** Números pares até 50
 - [x] **Exercício 13:** Múltiplos de 3 ímpares
 - [x] **Exercício 14:** Tabuada com número do usuário
-- [x] **Exercício 15:** Soma de pares digitados pelo usuário
+- [x] **Exercício 15:** Soma de pares digitados pe"lo usuário
 - [x] **Exercício 16:** PA (10 primeiros termos)
 - [x] **Exercício 17:** Números primos
 - [x] **Exercício 18:** Descobrindo palíndromo
