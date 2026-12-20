@@ -42,6 +42,19 @@ pelo professor Gustavo Guanabara no [Curso em Vídeo](https://cursoemvideo.com).
 - [x] **Exercício 20:** Maior e menor peso
 - [x] **Exercício 21:** Analisador completo
 
+### Laços de repetição (`while`)
+
+- [x] **Exercício 22:** Validação de dados
+- [x] **Exercício 23:** Jogo da adivinhação v2
+- [x] **Exercício 24:** Menu de opções
+- [x] **Exercicio 25:** Calculo de fatorial
+- [x] **Exercicio 26:** Progresão aritmetica com while
+- [x] **Exercicio 27:** Super Progressão aritmetica
+- [x] **Exercicio 28:** Sequencia de fibonacci
+- [x] **Exercicio 29:** Tratando varios valores
+- [x] **Exercicio 30** Maior e menor valores
+- [x] **Exercicio 31:**
+
 ---
 
 ## 🛠️ Tecnologias Utilizadas
