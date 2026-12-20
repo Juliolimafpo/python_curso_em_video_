@@ -1,6 +1,6 @@
 
 
-numero = int(input('Digite um numero: '))
+numero = int(input('Digite um número: '))
 c = numero
 fat = 1
 while  c > 0:
