@@ -1,6 +1,4 @@
 
-
-
 s = 0
 c = 0
 while True:
