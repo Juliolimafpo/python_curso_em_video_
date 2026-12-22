@@ -53,7 +53,12 @@ pelo professor Gustavo Guanabara no [Curso em Vídeo](https://cursoemvideo.com).
 - [x] **Exercicio 28:** Sequencia de fibonacci
 - [x] **Exercicio 29:** Tratando varios valores
 - [x] **Exercicio 30** Maior e menor valores
-- [x] **Exercicio 31:**
+- [x] **Exercicio 31:** Interrompendo while com break
+- [x] **Exercicio 32:** Super Tabuada
+- [x] **Exercicio 33:** Jogo impar ou par
+- [x] **Exercicio 34:** Analisando sexo e idade
+- [x] **Exercicio 35:** Analisando preços
+- [x] **Exercicio 36:** Sistema de caixa bancario
 
 ---
 
