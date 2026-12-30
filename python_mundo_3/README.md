@@ -29,12 +29,12 @@ pelo professor Gustavo Guanabara no [Curso em Vídeo](https://cursoemvideo.com).
 
 ### Listas (Parte 1)
 
-- [ ] **Exercício 07:** Maior e menor valores na lista
-- [ ] **Exercício 08:** Valores únicos em uma lista
-- [ ] **Exercício 09:** Lista ordenada sem repetições
-- [ ] **Exercício 10:** Extraindo dados de uma lista
-- [ ] **Exercício 11:** Dividindo valores em várias listas
-- [ ] **Exercício 12:** Validando expressões matemáticas
+- [x] **Exercício 07:** Maior e menor valores na lista
+- [x] **Exercício 08:** Valores únicos em uma lista
+- [x] **Exercício 09:** Lista ordenada sem repetições
+- [x] **Exercício 10:** Extraindo dados de uma lista
+- [x] **Exercício 11:** Dividindo valores em várias listas
+- [x] **Exercício 12:** Validando expressões matemáticas
 
 ### Listas (Parte 2)
 
