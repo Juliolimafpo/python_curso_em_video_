@@ -17,6 +17,6 @@ while True:
     if resp == 'N':
         break
 
-print(30*'-=')
+print(30*'-=-')
 valores.sort()
 print(f'Você digitou os valores {valores}')
